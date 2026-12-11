@@ -18,13 +18,13 @@ I'm particularly interested in transforming healthcare data into actionable insi
 
 ## 🚀 Featured Projects
 
-### 1. Malụmma Hospital Capability Routing System (MHCRS)
+### 1. Human Intelligence vs Rule-Based AI: A Python Comparison Study
 
-A healthcare technology prototype designed to help identify hospitals based on their available medical capabilities, with the goal of improving emergency referral decisions in Nigeria.
+A Python project that compares a keyword-matching chatbot with a human on common-sense questions and a "guess the pattern" game. It shows how rule-based AI follows its instructions strictly and fails when a question or pattern falls outside its rules, while humans use intuition and context to adapt.
 
-- Technologies: Python, Streamlit, LLM Integration, Groq API.
-- Focus: Digital Health, Healthcare Intelligence, AI Applications.
-- "View Project" (YOUR_PROJECT_LINK)
+Technologies: Python (standard library), if/else logic, keyword matching.
+Focus: AI Fundamentals, Rule-Based Systems, Human vs Machine Reasoning, AI Limitations.
+View Project: (https://github.com/Malumma-ai/Human-Intelligence-vs-Rule-Based-AI)
 
 ### **2. Data Science Judgment Benchmark (DSJB): Evaluating Gemini's Clinical Reasoning**
 
