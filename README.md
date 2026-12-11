@@ -26,14 +26,13 @@ A healthcare technology prototype designed to help identify hospitals based on t
 - Focus: Digital Health, Healthcare Intelligence, AI Applications.
 - "View Project" (YOUR_PROJECT_LINK)
 
-### 2. Stress Prediction Using Data Science
+### **2. Data Science Judgment Benchmark (DSJB): Evaluating Gemini's Clinical Reasoning**
 
-A data science project exploring the use of data analysis and machine learning techniques to identify patterns associated with stress.
+An AI evaluation project designed to assess Google Gemini's ability to perform clinical data science tasks, examining its technical accuracy, statistical reasoning, clinical interpretation, and potential failure modes using the UCI Cleveland Heart Disease dataset.
 
-- Technologies: Python, Pandas, Data Analysis, Machine Learning.
-- Focus: Predictive Analytics and Health Data.
-
-"View Project" (YOUR_PROJECT_LINK)
+- **Technologies:** Python, Google Gemini, Pandas, Scikit-learn.
+- **Focus:** Healthcare AI, Clinical Data Science, AI Evaluation, Responsible AI.
+"View Project" (https://github.com/Malumma-ai/dsjb-healthcare)
 
 ---
 
