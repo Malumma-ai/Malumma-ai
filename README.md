@@ -110,4 +110,4 @@ I'm open to collaborating on meaningful projects, contributing to open-source in
 
 ---
 
-# "Turning scientific understanding and data into meaningful healthcare solutions."
+# Turning scientific understanding and data into meaningful healthcare solutions.
